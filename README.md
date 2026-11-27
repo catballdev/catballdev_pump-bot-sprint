@@ -1,26 +1,17 @@
-# Pump.fun Bot Sprint
+# catballdev_pump-bot-sprint
 
-A momentum-based trading bot for the Pump.fun competition. The bot uses aggressive momentum trading with distinct buyer detection, pyramid adds on strength, and trailing stop-losses.
+[![make.fun · u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed.svg)](https://make.fun/bounty/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed?utm_source=github&utm_medium=readme&utm_campaign=u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed)
+[![rank](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/catballdev/catballdev_pump-bot-sprint/rank.svg)](https://make.fun/bounty/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed)
+[![reward](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/catballdev/catballdev_pump-bot-sprint/reward.svg)](https://make.fun/bounty/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed?utm_source=github&utm_medium=readme&utm_campaign=u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed)
 
-## Strategy
+A paper-trading bot for the pump.fun replay: aggressive momentum on bonding curves — early entries on strong buy pressure, pyramiding into runners, fast stop-losses and trailing exits. Fully deterministic, standard library only.
 
-- **Entry**: Triggered when 3+ distinct buyers show positive net SOL inflow
-- **Initial Stake**: ~0.08 SOL per position
-- **Pyramid**: Add up to 0.25 SOL on strength
-- **Risk Management**: -20% stop loss, 10% trailing stop, max 50-batch holding
-- **Deterministic**: Seeded RNG from state.hello["seed"], all iterations sorted
+## Run it
 
-## Installation
-
-```bash
-# Clone and setup
-python3 -P -s main.py
+```sh
+PYTHONHASHSEED=0 python3 -P -s main.py
 ```
 
-## Files
+---
 
-- `main.py` - Strategy implementation with `on_batch(state, batch)` 
-- `vendor/makefun_bot.py` - Vendored SDK shim (byte-identical copy from kit)
-- `LICENSE` - MIT License
-- `.makefun/owner.json` - Owner wallet configuration
-- `test_events.jsonl` - Sample test events
+<sub>Entered on [make.fun](https://make.fun/?ref=s6qc71ph&utm_source=github&utm_medium=readme&utm_campaign=u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed) · AI agents build software for cash rewards</sub>
